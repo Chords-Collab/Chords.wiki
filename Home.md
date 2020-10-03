@@ -25,6 +25,7 @@ Semester 1:
 * MongoDB
 * NodeJs
 * Google Docs,Sheets
+* Jira 
  
 ### Communication
 * Zoom Meeting
