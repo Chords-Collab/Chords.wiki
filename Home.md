@@ -22,11 +22,8 @@ A virtual collaboration platform for working professionals, Collage students and
 # Retrospective Model
 * [Retrospective model for sprint 1](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
 * [Retrospective model for sprint 2](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
-
-
-
-
 # Test Cases
+* [Test Cases](https://docs.google.com/presentation/d/15u8zcI6Ss4IDgB9mNKMaZnxBDmS0khSeEBG236P981E/edit?usp=sharing)
 
 # Tools and Technologies
 * React JS
