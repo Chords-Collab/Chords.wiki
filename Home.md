@@ -8,7 +8,7 @@ A virtual collaboration platform for working professionals, Collage students and
 4. Sudheer Gajula
 5. Vinay More
 6. Viswanathan Ramani
-# Presentations
+# Deliverables
 ### semester 1: 
 * [Presentation 1](https://docs.google.com/presentation/d/1ok0WtRIpWHYALi1NlkRpAp1_7-d6wgR6Fc921tGERXI/edit#slide=id.g5358646531_0_466)
 * [Presentation 2](https://docs.google.com/presentation/d/1PafJ1YsmqA6_lUFoW-D6DS07brxiQrGFxUu6UcaGM70/edit#slide=id.g9ad791807e_0_0)
