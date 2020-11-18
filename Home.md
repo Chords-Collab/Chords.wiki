@@ -1,6 +1,6 @@
 # Welcome to the Chords wiki!
 A virtual collaboration platform for working professionals, Collage students and people working in a team but are in different locations and different time zones for effective and easy professional communication. 
-# Photos
+
 # Team Members
 1. Beibei Zhang 
 2. Pradnya Sangoram
@@ -11,10 +11,11 @@ A virtual collaboration platform for working professionals, Collage students and
 # Presentations
 * [Presentation 1](https://docs.google.com/presentation/d/1ok0WtRIpWHYALi1NlkRpAp1_7-d6wgR6Fc921tGERXI/edit#slide=id.g5358646531_0_466)
 * [Presentation 2](https://docs.google.com/presentation/d/1PafJ1YsmqA6_lUFoW-D6DS07brxiQrGFxUu6UcaGM70/edit#slide=id.g9ad791807e_0_0)
+*[Technical Paper](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
 
 # Product Backlog
 ### Semester 1: 
-* [Backlog 1](https://ps0108.atlassian.net/secure/RapidBoard.jspa?projectKey=CHORDS&rapidView=1&view=planning.nodetail&atlOrigin=eyJpIjoiNGUyZDY3NDM3NGNmNGQxODg2ZDI1NjlmODViZjk4YTYiLCJwIjoiaiJ9)
+* [Backlog ](https://ps0108.atlassian.net/secure/RapidBoard.jspa?projectKey=CHORDS&rapidView=1&view=planning.nodetail&atlOrigin=eyJpIjoiNGUyZDY3NDM3NGNmNGQxODg2ZDI1NjlmODViZjk4YTYiLCJwIjoiaiJ9)
 # Sprint and Retrospective
 
 
