@@ -8,6 +8,10 @@ A virtual collaboration platform for working professionals, Collage students and
 4. Sudheer Gajula
 5. Vinay More
 6. Viswanathan Ramani
+# Chords installation manual
+* [Installation manual](https://drive.google.com/file/d/1CuuXadcz5uk8d1jni68-qlNglVdFIH39/view?usp=sharing)
+# Chords user manual
+* [user manual](https://drive.google.com/file/d/1jhsR-GnbtAkuZYzd6zVcvs8gF7vfwI2N/view?usp=sharing)
 # Deliverables
 ### semester 1: 
 * [Presentation 1](https://docs.google.com/presentation/d/1ok0WtRIpWHYALi1NlkRpAp1_7-d6wgR6Fc921tGERXI/edit#slide=id.g5358646531_0_466)
