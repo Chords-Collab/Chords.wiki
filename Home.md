@@ -17,11 +17,11 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Sprint](https://docs.google.com/presentation/d/1Bl0ZnlRGCVIZuD2TIZVTmZzuDJapWPFC0GrCJaDa6a8/edit?usp=sharing )
 # Product Backlog
 ### Semester 1: 
-* [Backlog ](https://ps0108.atlassian.net/secure/RapidBoard.jspa?projectKey=CHORDS&rapidView=1&view=planning.nodetail&atlOrigin=eyJpIjoiNGUyZDY3NDM3NGNmNGQxODg2ZDI1NjlmODViZjk4YTYiLCJwIjoiaiJ9)
-
+* 
 # Retrospective Model
 * [Retrospective model for sprint 1](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
 * [Retrospective model for sprint 2](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
+* [Retrospective model for sprint 3](https://docs.google.com/presentation/d/1hNGWd5HHoFzDy3q-eMwjW6wG-leIJdHCSmy7G712L20/edit#slide=id.ga3025b0fe9_0_0)
 # Test Cases
 * [Test Cases](https://docs.google.com/presentation/d/15u8zcI6Ss4IDgB9mNKMaZnxBDmS0khSeEBG236P981E/edit?usp=sharing)
 
