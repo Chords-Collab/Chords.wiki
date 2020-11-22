@@ -1,5 +1,5 @@
 # Welcome to the Chords wiki!
-A virtual collaboration platform for working professionals, Collage students and people working in a team but are in different locations and different time zones for effective and easy professional communication. 
+A virtual collaboration platform for working professionals, Collage students and people working in a team but are in different locations and different time zones for effective and easy professional communication. Chords have features like channel creation for seprat
 
 # Team Members
 1. Beibei Zhang 
