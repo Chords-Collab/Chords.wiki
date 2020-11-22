@@ -17,7 +17,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Sprint](https://docs.google.com/presentation/d/1Bl0ZnlRGCVIZuD2TIZVTmZzuDJapWPFC0GrCJaDa6a8/edit?usp=sharing )
 # Product Backlog
 ### Semester 1: 
-* 
+* [Backlog](https://docs.google.com/presentation/d/1V8SBJy5qouaZV45ZggOwI_bYqsxQvq0Ygj3tjHp6kwI/edit?usp=sharing)
 # Retrospective Model
 * [Retrospective model for sprint 1](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
 * [Retrospective model for sprint 2](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
