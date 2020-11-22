@@ -18,10 +18,10 @@ A virtual collaboration platform for working professionals, Collage students and
 # Product Backlog
 ### Semester 1: 
 * [Backlog](https://docs.google.com/presentation/d/1V8SBJy5qouaZV45ZggOwI_bYqsxQvq0Ygj3tjHp6kwI/edit?usp=sharing)
-# Retrospective Model
-* [Retrospective model for sprint 1](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
-* [Retrospective model for sprint 2](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
-* [Retrospective model for sprint 3](https://docs.google.com/presentation/d/1hNGWd5HHoFzDy3q-eMwjW6wG-leIJdHCSmy7G712L20/edit#slide=id.ga3025b0fe9_0_0)
+# Retrospective
+* [Retrospective for sprint 1](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
+* [Retrospective for sprint 2](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
+* [Retrospective for sprint 3](https://docs.google.com/presentation/d/1hNGWd5HHoFzDy3q-eMwjW6wG-leIJdHCSmy7G712L20/edit#slide=id.ga3025b0fe9_0_0)
 # Test Cases
 * [Test Cases](https://docs.google.com/presentation/d/15u8zcI6Ss4IDgB9mNKMaZnxBDmS0khSeEBG236P981E/edit?usp=sharing)
 
