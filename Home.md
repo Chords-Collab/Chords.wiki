@@ -20,12 +20,19 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Presentation 2](https://docs.google.com/presentation/d/1PafJ1YsmqA6_lUFoW-D6DS07brxiQrGFxUu6UcaGM70/edit#slide=id.g9ad791807e_0_0)
 * [Technical Paper](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
 * [Presentation 3](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
-#
-# Sprint
-* [Sprint](https://docs.google.com/presentation/d/1Bl0ZnlRGCVIZuD2TIZVTmZzuDJapWPFC0GrCJaDa6a8/edit?usp=sharing )
+
+# Sprint Report
+* [Sprint 1]()
+* [Sprint 2](https://docs.google.com/presentation/d/1fGbJeUAGPKhgKDK4L1sk5YvznmrfMmvN0nnxKLY_MCY/edit?usp=sharing)
+* [Sprint 3](https://docs.google.com/presentation/d/1w5il5ZPtY1cYtSZZi3F-bbZcT3hkX_lNHfLaudTx4QE/edit?usp=sharing)
+* [Sprint 4](https://docs.google.com/presentation/d/1ha8UDPMeVydxowtD8QIl3zPRJox1WOiJkNUENjj-QlE/edit?usp=sharing)
+
 # Product Backlog
 ### Semester 1: 
 * [Backlog](https://docs.google.com/presentation/d/1V8SBJy5qouaZV45ZggOwI_bYqsxQvq0Ygj3tjHp6kwI/edit?usp=sharing)
+
+# Acceptance Criteria
+* [Acceptance Criteria ](https://docs.google.com/presentation/d/1_APx-heT7NA4UcJJAjxJ_CUktZ0kFnjQcLpw3sA03UQ/edit?usp=sharing)
 # Retrospective
 * [Retrospective for sprint 1](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
 * [Retrospective for sprint 2](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
