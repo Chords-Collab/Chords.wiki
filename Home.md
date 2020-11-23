@@ -1,4 +1,5 @@
 # Welcome to the Chords wiki!
+
 A virtual collaboration platform for working professionals, Collage students and people working in a team but are in different locations and different time zones for effective and easy professional communication. Chords have features, such as schedule meetings, keep track of discussion, and share resources, separate channel creation for multiple participants and communicate virtually to build a better teamwork environment. 
 
 # Team Members
@@ -8,12 +9,16 @@ A virtual collaboration platform for working professionals, Collage students and
 4. Sudheer Gajula
 5. Vinay More
 6. Viswanathan Ramani
+### Chords
+![Chords](https://drive.google.com/drive/u/0/search?q=type:image)
 # Chords installation manual
 * [Installation manual](https://drive.google.com/file/d/1CuuXadcz5uk8d1jni68-qlNglVdFIH39/view?usp=sharing)
 # Chords user manual
 * [User manual](https://drive.google.com/file/d/1jhsR-GnbtAkuZYzd6zVcvs8gF7vfwI2N/view?usp=sharing)
 # Demo
 * Chords Demo
+# Project Requirements:
+
 # Deliverables
 ### semester 1: 
 * [Deliverables 1](https://docs.google.com/presentation/d/1ok0WtRIpWHYALi1NlkRpAp1_7-d6wgR6Fc921tGERXI/edit#slide=id.g5358646531_0_466)
