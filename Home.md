@@ -34,6 +34,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * Firebase
 * MongoDB
 * NodeJs
+* Google Drive
 * Google Docs,Sheets
 * Jira 
  
