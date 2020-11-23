@@ -38,13 +38,13 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Test Cases](https://docs.google.com/spreadsheets/d/1mdS0MGOGx3wyL0Zymt-S-a3qJhGvI1QGyP-jupDi6YY/edit?usp=sharing)
 
 # Retrospective
-* [Retrospective for sprint 1](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
-* [Retrospective for sprint 2](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
-* [Retrospective for sprint 3](https://docs.google.com/presentation/d/1hNGWd5HHoFzDy3q-eMwjW6wG-leIJdHCSmy7G712L20/edit#slide=id.ga3025b0fe9_0_0)
-* [Retrospective for sprint 4](https://docs.google.com/presentation/d/1OQ25dmNEjcZ0hFWPX44N8IMDR2FPuwTDAaGzPtBZgo4/edit?usp=sharing)
+* [Retrospective (sprint 1)](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
+* [Retrospective (sprint 2)](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
+* [Retrospective (sprint 3)](https://docs.google.com/presentation/d/1hNGWd5HHoFzDy3q-eMwjW6wG-leIJdHCSmy7G712L20/edit#slide=id.ga3025b0fe9_0_0)
+* [Retrospective (sprint 4)](https://docs.google.com/presentation/d/1OQ25dmNEjcZ0hFWPX44N8IMDR2FPuwTDAaGzPtBZgo4/edit?usp=sharing)
 
 # Final Report
-*[CS691_Final Report](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
+* [CS691_Final Report](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
 
 # Tools and Technologies
 * React JS
