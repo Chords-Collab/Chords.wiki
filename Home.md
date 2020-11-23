@@ -12,12 +12,15 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Installation manual](https://drive.google.com/file/d/1CuuXadcz5uk8d1jni68-qlNglVdFIH39/view?usp=sharing)
 # Chords user manual
 * [User manual](https://drive.google.com/file/d/1jhsR-GnbtAkuZYzd6zVcvs8gF7vfwI2N/view?usp=sharing)
+# Demo
+* 
 # Deliverables
 ### semester 1: 
 * [Presentation 1](https://docs.google.com/presentation/d/1ok0WtRIpWHYALi1NlkRpAp1_7-d6wgR6Fc921tGERXI/edit#slide=id.g5358646531_0_466)
 * [Presentation 2](https://docs.google.com/presentation/d/1PafJ1YsmqA6_lUFoW-D6DS07brxiQrGFxUu6UcaGM70/edit#slide=id.g9ad791807e_0_0)
 * [Technical Paper](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
 * [Presentation 3](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
+#
 # Sprint
 * [Sprint](https://docs.google.com/presentation/d/1Bl0ZnlRGCVIZuD2TIZVTmZzuDJapWPFC0GrCJaDa6a8/edit?usp=sharing )
 # Product Backlog
