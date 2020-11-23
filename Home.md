@@ -13,16 +13,16 @@ A virtual collaboration platform for working professionals, Collage students and
 # Chords user manual
 * [User manual](https://drive.google.com/file/d/1jhsR-GnbtAkuZYzd6zVcvs8gF7vfwI2N/view?usp=sharing)
 # Demo
-* 
+* Chords Demo
 # Deliverables
 ### semester 1: 
-* [Presentation 1](https://docs.google.com/presentation/d/1ok0WtRIpWHYALi1NlkRpAp1_7-d6wgR6Fc921tGERXI/edit#slide=id.g5358646531_0_466)
-* [Presentation 2](https://docs.google.com/presentation/d/1PafJ1YsmqA6_lUFoW-D6DS07brxiQrGFxUu6UcaGM70/edit#slide=id.g9ad791807e_0_0)
-* [Technical Paper](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
-* [Presentation 3](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
+* [Deliverables 1](https://docs.google.com/presentation/d/1ok0WtRIpWHYALi1NlkRpAp1_7-d6wgR6Fc921tGERXI/edit#slide=id.g5358646531_0_466)
+* [Deliverables 2](https://docs.google.com/presentation/d/1PafJ1YsmqA6_lUFoW-D6DS07brxiQrGFxUu6UcaGM70/edit#slide=id.g9ad791807e_0_0)
+* [Deliverables 3](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
+* [Deliverables 4](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
 
 # Sprint Report
-* [Sprint 1]()
+* [Sprint 1](https://docs.google.com/presentation/d/14lizQRAnq0zEtbSTXmEMy1LUAPpZCzUfhP93Pq6Mg1A/edit?usp=sharing)
 * [Sprint 2](https://docs.google.com/presentation/d/1fGbJeUAGPKhgKDK4L1sk5YvznmrfMmvN0nnxKLY_MCY/edit?usp=sharing)
 * [Sprint 3](https://docs.google.com/presentation/d/1w5il5ZPtY1cYtSZZi3F-bbZcT3hkX_lNHfLaudTx4QE/edit?usp=sharing)
 * [Sprint 4](https://docs.google.com/presentation/d/1ha8UDPMeVydxowtD8QIl3zPRJox1WOiJkNUENjj-QlE/edit?usp=sharing)
@@ -33,13 +33,18 @@ A virtual collaboration platform for working professionals, Collage students and
 
 # Acceptance Criteria
 * [Acceptance Criteria ](https://docs.google.com/presentation/d/1_APx-heT7NA4UcJJAjxJ_CUktZ0kFnjQcLpw3sA03UQ/edit?usp=sharing)
+
+# Test Cases
+* [Test Cases](https://docs.google.com/spreadsheets/d/1mdS0MGOGx3wyL0Zymt-S-a3qJhGvI1QGyP-jupDi6YY/edit?usp=sharing)
+
 # Retrospective
 * [Retrospective for sprint 1](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
 * [Retrospective for sprint 2](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
 * [Retrospective for sprint 3](https://docs.google.com/presentation/d/1hNGWd5HHoFzDy3q-eMwjW6wG-leIJdHCSmy7G712L20/edit#slide=id.ga3025b0fe9_0_0)
 * [Retrospective for sprint 4](https://docs.google.com/presentation/d/1OQ25dmNEjcZ0hFWPX44N8IMDR2FPuwTDAaGzPtBZgo4/edit?usp=sharing)
-# Test Cases
-* [Test Cases](https://docs.google.com/spreadsheets/d/1mdS0MGOGx3wyL0Zymt-S-a3qJhGvI1QGyP-jupDi6YY/edit?usp=sharing)
+
+# Final Report
+*[CS691_Final Report](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
 
 # Tools and Technologies
 * React JS
