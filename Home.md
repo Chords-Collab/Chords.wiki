@@ -37,6 +37,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Deliverables 4](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
 
 # Sprint Report
+### semester 1: 
 * [Sprint 1](https://docs.google.com/presentation/d/14lizQRAnq0zEtbSTXmEMy1LUAPpZCzUfhP93Pq6Mg1A/edit?usp=sharing)
 * [Sprint 2](https://docs.google.com/presentation/d/1fGbJeUAGPKhgKDK4L1sk5YvznmrfMmvN0nnxKLY_MCY/edit?usp=sharing)
 * [Sprint 3](https://docs.google.com/presentation/d/1w5il5ZPtY1cYtSZZi3F-bbZcT3hkX_lNHfLaudTx4QE/edit?usp=sharing)
@@ -53,6 +54,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Test Cases](https://docs.google.com/spreadsheets/d/1mdS0MGOGx3wyL0Zymt-S-a3qJhGvI1QGyP-jupDi6YY/edit?usp=sharing)
 
 # Retrospective
+### semester 1: 
 * [Retrospective (sprint 1)](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
 * [Retrospective (sprint 2)](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
 * [Retrospective (sprint 3)](https://docs.google.com/presentation/d/1hNGWd5HHoFzDy3q-eMwjW6wG-leIJdHCSmy7G712L20/edit#slide=id.ga3025b0fe9_0_0)
