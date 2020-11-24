@@ -10,14 +10,13 @@ A virtual collaboration platform for working professionals, Collage students and
 5. Vinay More
 6. Viswanathan Ramani
 ### Chords pictures
-![Chords](![Chords](https://drive.google.com/drive/u/0/search?q=type:image) )
+
 # Chords installation manual
 * [Installation manual](https://drive.google.com/file/d/1CuuXadcz5uk8d1jni68-qlNglVdFIH39/view?usp=sharing)
 # Chords user manual
 * [User manual](https://drive.google.com/file/d/1jhsR-GnbtAkuZYzd6zVcvs8gF7vfwI2N/view?usp=sharing)
 # Demo
 * Chords Demo
-# Project Requirements:
 
 # Deliverables
 ### semester 1: 
