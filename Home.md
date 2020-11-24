@@ -12,6 +12,8 @@ A virtual collaboration platform for working professionals, Collage students and
 ### Chords Images
 ### Login
 <img src="https://user-images.githubusercontent.com/23011556/100029570-9531bb80-2dbf-11eb-829b-e1b32e69876e.jpeg" width="550">
+
+
 ### Dashboard
 <img src="https://user-images.githubusercontent.com/23011556/100030572-d4610c00-2dc1-11eb-96ff-1f3cbfa29d5a.jpeg" width="550">
 
