@@ -10,10 +10,8 @@ A virtual collaboration platform for working professionals, Collage students and
 5. Vinay More
 6. Viswanathan Ramani
 ### Chords pictures
-<img src="https://user-images.githubusercontent.com/23011556/100029570-9531bb80-2dbf-11eb-829b-e1b32e69876e.jpeg" width="100">
+<img src="https://user-images.githubusercontent.com/23011556/100029570-9531bb80-2dbf-11eb-829b-e1b32e69876e.jpeg" width="250">
 
-
-![login](https://user-images.githubusercontent.com/23011556/100029570-9531bb80-2dbf-11eb-829b-e1b32e69876e.jpeg)
 # Chords installation manual
 * [Installation manual](https://drive.google.com/file/d/1CuuXadcz5uk8d1jni68-qlNglVdFIH39/view?usp=sharing)
 # Chords user manual
