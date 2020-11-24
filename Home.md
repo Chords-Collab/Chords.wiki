@@ -18,7 +18,8 @@ A virtual collaboration platform for working professionals, Collage students and
 <img src="https://user-images.githubusercontent.com/23011556/100030572-d4610c00-2dc1-11eb-96ff-1f3cbfa29d5a.jpeg" width="550">
 
 ### Chat page
-<img src="https://user-images.githubusercontent.com/23011556/100030572-d4610c00-2dc1-11eb-96ff-1f3cbfa29d5a.jpeg" width="550">
+
+<img src="https://user-images.githubusercontent.com/23011556/100032699-91edfe00-2dc6-11eb-9ceb-06f1ebc4fcd2.jpeg" width="550">
 
 
 # Chords installation manual
