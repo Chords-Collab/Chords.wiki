@@ -34,12 +34,17 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Deliverables 3](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
 * [Deliverables 4](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
 
+### semester 2: 
+* [Deliverables 1](https://docs.google.com/presentation/d/1FeXZ6bsEIsEZaiUMOODmkrWzT2lz79jibpJhqq67wF0/edit#slide=id.gbe9a043d2c_0_15403)
+
 # Sprint Report
 ### semester 1: 
 * [Sprint 1](https://docs.google.com/presentation/d/14lizQRAnq0zEtbSTXmEMy1LUAPpZCzUfhP93Pq6Mg1A/edit?usp=sharing)
 * [Sprint 2](https://docs.google.com/presentation/d/1fGbJeUAGPKhgKDK4L1sk5YvznmrfMmvN0nnxKLY_MCY/edit?usp=sharing)
 * [Sprint 3](https://docs.google.com/presentation/d/1w5il5ZPtY1cYtSZZi3F-bbZcT3hkX_lNHfLaudTx4QE/edit?usp=sharing)
 * [Sprint 4](https://docs.google.com/presentation/d/1ha8UDPMeVydxowtD8QIl3zPRJox1WOiJkNUENjj-QlE/edit?usp=sharing)
+
+### semester 2:  
 
 # Product Backlog
 ### Semester 1: 
