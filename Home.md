@@ -5,6 +5,7 @@ A virtual collaboration platform for working professionals, Collage students and
 # Team Members
 1. Beibei Zhang 
 2. Pradnya Sangoram
+<img src="![preeti](https://user-images.githubusercontent.com/23011556/108920192-3835e380-7602-11eb-9941-0599b75febff.jpeg)" width="">
 3. Priti Sherekar
 4. Sudheer Gajula
 5. Vinay More
