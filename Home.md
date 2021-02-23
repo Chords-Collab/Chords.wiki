@@ -70,7 +70,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [CS691_Final Report](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
 
 # Technical Paper
-*[CS692_tech_paper](https://drive.google.com/file/d/1HDVSZBDiwp4Z8PSf2ZO6Jmr-m7dDZlOh/view?usp=sharing)
+* [CS692_tech_paper](https://drive.google.com/file/d/1HDVSZBDiwp4Z8PSf2ZO6Jmr-m7dDZlOh/view?usp=sharing)
 
 
 # Tools and Technologies
