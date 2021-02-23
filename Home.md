@@ -29,13 +29,13 @@ A virtual collaboration platform for working professionals, Collage students and
 
 # Deliverables
 ### semester 1: 
-* [Deliverables 1](https://docs.google.com/presentation/d/1ok0WtRIpWHYALi1NlkRpAp1_7-d6wgR6Fc921tGERXI/edit#slide=id.g5358646531_0_466)
-* [Deliverables 2](https://docs.google.com/presentation/d/1PafJ1YsmqA6_lUFoW-D6DS07brxiQrGFxUu6UcaGM70/edit#slide=id.g9ad791807e_0_0)
-* [Deliverables 3](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
-* [Deliverables 4](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
+* [Deliverable 1](https://docs.google.com/presentation/d/1ok0WtRIpWHYALi1NlkRpAp1_7-d6wgR6Fc921tGERXI/edit#slide=id.g5358646531_0_466)
+* [Deliverable 2](https://docs.google.com/presentation/d/1PafJ1YsmqA6_lUFoW-D6DS07brxiQrGFxUu6UcaGM70/edit#slide=id.g9ad791807e_0_0)
+* [Deliverable 3](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
+* [Deliverable 4](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
 
 ### semester 2: 
-* [Deliverables 1](https://docs.google.com/presentation/d/1FeXZ6bsEIsEZaiUMOODmkrWzT2lz79jibpJhqq67wF0/edit#slide=id.gbe9a043d2c_0_15403)
+* [Deliverable 1](https://docs.google.com/presentation/d/1FeXZ6bsEIsEZaiUMOODmkrWzT2lz79jibpJhqq67wF0/edit#slide=id.gbe9a043d2c_0_15403)
 
 # Sprint Report
 ### semester 1: 
@@ -44,7 +44,8 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Sprint 3](https://docs.google.com/presentation/d/1w5il5ZPtY1cYtSZZi3F-bbZcT3hkX_lNHfLaudTx4QE/edit?usp=sharing)
 * [Sprint 4](https://docs.google.com/presentation/d/1ha8UDPMeVydxowtD8QIl3zPRJox1WOiJkNUENjj-QlE/edit?usp=sharing)
 
-### semester 2:  
+### semester 2:
+* [Sprint 5](https://docs.google.com/presentation/d/1RHmCn8VD2eYUK6o_dir019aLc14q5-iq2QQ0sWsceK4/edit?usp=sharing)  
 
 # Product Backlog
 ### Semester 1: 
@@ -63,7 +64,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Retrospective (sprint 3)](https://docs.google.com/presentation/d/1hNGWd5HHoFzDy3q-eMwjW6wG-leIJdHCSmy7G712L20/edit#slide=id.ga3025b0fe9_0_0)
 * [Retrospective (sprint 4)](https://docs.google.com/presentation/d/1OQ25dmNEjcZ0hFWPX44N8IMDR2FPuwTDAaGzPtBZgo4/edit?usp=sharing)
 ### semester 2:
-* retrospective (sprint 5)
+* [Retrospective (sprint 5)](https://docs.google.com/presentation/d/1RHmCn8VD2eYUK6o_dir019aLc14q5-iq2QQ0sWsceK4/edit?usp=sharing)
 # Final Report
 * [CS691_Final Report](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
 
