@@ -35,8 +35,8 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Deliverable 4](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
 
 ### semester 2: 
-* [Deliverable 1](https://docs.google.com/presentation/d/1FeXZ6bsEIsEZaiUMOODmkrWzT2lz79jibpJhqq67wF0/edit#slide=id.gbe9a043d2c_0_15403)
-* [Deliverable 2](https://docs.google.com/presentation/d/12hQEpTPswN-bQs5ZXnEMjHd1aPGXBWowwwZww8XnHuY/edit?usp=sharing)
+* [Deliverable 5](https://docs.google.com/presentation/d/1FeXZ6bsEIsEZaiUMOODmkrWzT2lz79jibpJhqq67wF0/edit#slide=id.gbe9a043d2c_0_15403)
+* [Deliverable 6](https://docs.google.com/presentation/d/12hQEpTPswN-bQs5ZXnEMjHd1aPGXBWowwwZww8XnHuY/edit?usp=sharing)
 
 # Sprint Report
 ### semester 1: 
