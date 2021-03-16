@@ -10,7 +10,7 @@ A virtual collaboration platform for working professionals, Collage students and
 5. Vinay More
 6. Viswanathan Ramani
 
-<img src="https://user-images.githubusercontent.com/23011556/111379459-8bd3a400-8679-11eb-80f8-948e1e74067a.jpeg' width="550">
+<img src="https://user-images.githubusercontent.com/23011556/111379459-8bd3a400-8679-11eb-80f8-948e1e74067a.jpeg" width="550">
 ### Chords Images
 ### Login
 <img src="https://user-images.githubusercontent.com/23011556/100029570-9531bb80-2dbf-11eb-829b-e1b32e69876e.jpeg" width="550">
