@@ -9,6 +9,7 @@ A virtual collaboration platform for working professionals, Collage students and
 4. Sudheer Gajula
 5. Vinay More
 6. Viswanathan Ramani
+
 <img src="https://user-images.githubusercontent.com/23011556/111379459-8bd3a400-8679-11eb-80f8-948e1e74067a.jpeg' width="550"
 ### Chords Images
 ### Login
