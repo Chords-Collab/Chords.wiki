@@ -67,6 +67,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Retrospective (sprint 4)](https://docs.google.com/presentation/d/1OQ25dmNEjcZ0hFWPX44N8IMDR2FPuwTDAaGzPtBZgo4/edit?usp=sharing)
 ### semester 2:
 * [Retrospective (sprint 5)](https://docs.google.com/presentation/d/1FLlQliBAmF3nu6GTBpNUOjnjxDmuBU3Lg387xSJlQmA/edit?usp=sharing)
+* [Retrospective (Sprint 6)](https://docs.google.com/presentation/d/1iP_upzRInwfMmgJZ-CRjwxplpY7mzEdygiha3q_CvPo/edit?usp=sharing)
 
 # Final Report
 * [CS691_Final Report](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
