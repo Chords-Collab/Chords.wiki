@@ -52,7 +52,7 @@ A virtual collaboration platform for working professionals, Collage students and
 ### semester 2:
 * [Sprint 5](https://docs.google.com/presentation/d/1RHmCn8VD2eYUK6o_dir019aLc14q5-iq2QQ0sWsceK4/edit?usp=sharing)  
 * [Sprint 6](https://docs.google.com/presentation/d/1CPg-kA4fZahvmGB7FCcCmheORi5kjVh738uISKjeyZc/edit?usp=sharing)
-
+* [Sprint 7](https://docs.google.com/presentation/d/1UIKxiAZCp1bSwfQh1yf1FnszmM8dDsVVNnut4MgwC9s/edit?usp=sharing)
 # Product Backlog
 ### Semester 1: 
 * [Backlog](https://docs.google.com/presentation/d/1V8SBJy5qouaZV45ZggOwI_bYqsxQvq0Ygj3tjHp6kwI/edit?usp=sharing)
