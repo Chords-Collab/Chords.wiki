@@ -42,6 +42,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Deliverable 5](https://docs.google.com/presentation/d/1FeXZ6bsEIsEZaiUMOODmkrWzT2lz79jibpJhqq67wF0/edit#slide=id.gbe9a043d2c_0_15403)
 * [Deliverable 6](https://docs.google.com/presentation/d/12hQEpTPswN-bQs5ZXnEMjHd1aPGXBWowwwZww8XnHuY/edit?usp=sharing)
 * [Deliverable 7](https://docs.google.com/presentation/d/1Ys3q2o-VBUoZFxZXv9A_qRKfHkznJy03MqTOmPvOydM/edit#slide=id.gbe9a043d2c_0_3841 )
+
 # Sprint Report
 ### semester 1: 
 * [Sprint 1](https://docs.google.com/presentation/d/14lizQRAnq0zEtbSTXmEMy1LUAPpZCzUfhP93Pq6Mg1A/edit?usp=sharing)
@@ -53,6 +54,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Sprint 5](https://docs.google.com/presentation/d/1RHmCn8VD2eYUK6o_dir019aLc14q5-iq2QQ0sWsceK4/edit?usp=sharing)  
 * [Sprint 6](https://docs.google.com/presentation/d/1CPg-kA4fZahvmGB7FCcCmheORi5kjVh738uISKjeyZc/edit?usp=sharing)
 * [Sprint 7](https://docs.google.com/presentation/d/1UIKxiAZCp1bSwfQh1yf1FnszmM8dDsVVNnut4MgwC9s/edit?usp=sharing)
+
 # Product Backlog
 ### Semester 1: 
 * [Backlog](https://docs.google.com/presentation/d/1V8SBJy5qouaZV45ZggOwI_bYqsxQvq0Ygj3tjHp6kwI/edit?usp=sharing)
@@ -69,15 +71,17 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Retrospective (sprint 2)](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
 * [Retrospective (sprint 3)](https://docs.google.com/presentation/d/1hNGWd5HHoFzDy3q-eMwjW6wG-leIJdHCSmy7G712L20/edit#slide=id.ga3025b0fe9_0_0)
 * [Retrospective (sprint 4)](https://docs.google.com/presentation/d/1OQ25dmNEjcZ0hFWPX44N8IMDR2FPuwTDAaGzPtBZgo4/edit?usp=sharing)
+
 ### semester 2:
 * [Retrospective (sprint 5)](https://docs.google.com/presentation/d/1FLlQliBAmF3nu6GTBpNUOjnjxDmuBU3Lg387xSJlQmA/edit?usp=sharing)
 * [Retrospective (Sprint 6)](https://docs.google.com/presentation/d/1iP_upzRInwfMmgJZ-CRjwxplpY7mzEdygiha3q_CvPo/edit?usp=sharing)
 * [Retrospective (sprint 7)](https://docs.google.com/presentation/d/1ekxieIreari5-Uj_ZDJ2va6YjOmNnttgA3jAb1iCoI4/edit?usp=sharing)
+
 # Final Report
 * [CS691_Final Report](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs )
 
 # Technical Paper
-* [CS692_Report Sprint 6](https://drive.google.com/file/d/16wKFv8_WCbSFisKxaeIgEz30sCDrTYfB/view?usp=sharing)
+* [CS692_Report](https://drive.google.com/file/d/16wKFv8_WCbSFisKxaeIgEz30sCDrTYfB/view?usp=sharing)
 
 
 # Tools and Technologies
