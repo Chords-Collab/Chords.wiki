@@ -43,6 +43,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Deliverable 5](https://docs.google.com/presentation/d/1FeXZ6bsEIsEZaiUMOODmkrWzT2lz79jibpJhqq67wF0/edit#slide=id.gbe9a043d2c_0_15403)
 * [Deliverable 6](https://docs.google.com/presentation/d/12hQEpTPswN-bQs5ZXnEMjHd1aPGXBWowwwZww8XnHuY/edit?usp=sharing)
 * [Deliverable 7](https://docs.google.com/presentation/d/1Ys3q2o-VBUoZFxZXv9A_qRKfHkznJy03MqTOmPvOydM/edit#slide=id.gbe9a043d2c_0_3841 )
+* [Deliverable 8](https://docs.google.com/presentation/d/1sBGnL79CS0hlgRZngVUFz-LmpOIdCw9dYYXZwmvDt-w/edit#slide=id.gc8632e13ee_0_8)
 
 # Sprint Report
 ### semester 1: 
@@ -55,6 +56,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Sprint 5](https://docs.google.com/presentation/d/1RHmCn8VD2eYUK6o_dir019aLc14q5-iq2QQ0sWsceK4/edit?usp=sharing)  
 * [Sprint 6](https://docs.google.com/presentation/d/1CPg-kA4fZahvmGB7FCcCmheORi5kjVh738uISKjeyZc/edit?usp=sharing)
 * [Sprint 7](https://docs.google.com/presentation/d/1UIKxiAZCp1bSwfQh1yf1FnszmM8dDsVVNnut4MgwC9s/edit?usp=sharing)
+*
 
 # Product Backlog
 ### Semester 1: 
