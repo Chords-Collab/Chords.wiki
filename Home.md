@@ -60,7 +60,10 @@ A virtual collaboration platform for working professionals, Collage students and
 
 # Product Backlog
 ### Semester 1: 
-* [Backlog](https://docs.google.com/presentation/d/1V8SBJy5qouaZV45ZggOwI_bYqsxQvq0Ygj3tjHp6kwI/edit?usp=sharing)
+* [CS691 Product Backlog](https://docs.google.com/presentation/d/1V8SBJy5qouaZV45ZggOwI_bYqsxQvq0Ygj3tjHp6kwI/edit?usp=sharing)
+
+### Semester 2:
+* [CS692 Product Backlog](https://docs.google.com/presentation/d/1pkcbePrZRMU69UaR6XYcL4X9a5DkrMctiix1cVmnW-w/edit?usp=sharing)
 
 # Acceptance Criteria
 * [Acceptance Criteria ](https://docs.google.com/presentation/d/1_APx-heT7NA4UcJJAjxJ_CUktZ0kFnjQcLpw3sA03UQ/edit?usp=sharing)
