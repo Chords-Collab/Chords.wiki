@@ -65,12 +65,6 @@ A virtual collaboration platform for working professionals, Collage students and
 ### Semester 2:
 * [CS692 Product Backlog](https://docs.google.com/presentation/d/1pkcbePrZRMU69UaR6XYcL4X9a5DkrMctiix1cVmnW-w/edit?usp=sharing)
 
-# Acceptance Criteria
-* [Acceptance Criteria ](https://docs.google.com/presentation/d/1_APx-heT7NA4UcJJAjxJ_CUktZ0kFnjQcLpw3sA03UQ/edit?usp=sharing)
-
-# Test Cases
-* [Test Cases](https://docs.google.com/spreadsheets/d/1mdS0MGOGx3wyL0Zymt-S-a3qJhGvI1QGyP-jupDi6YY/edit?usp=sharing)
-
 # Retrospective
 ### semester 1: 
 * [Retrospective (sprint 1)](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
