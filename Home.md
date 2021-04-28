@@ -12,21 +12,6 @@ A virtual collaboration platform for working professionals, Collage students and
 
 <img src="https://user-images.githubusercontent.com/23011556/111379459-8bd3a400-8679-11eb-80f8-948e1e74067a.jpeg" width="870" height="700">
 
-
-
-### Chords Images
-### Login
-<img src="https://user-images.githubusercontent.com/23011556/100029570-9531bb80-2dbf-11eb-829b-e1b32e69876e.jpeg" width="550">
-
-
-### Dashboard
-<img src="https://user-images.githubusercontent.com/23011556/100030572-d4610c00-2dc1-11eb-96ff-1f3cbfa29d5a.jpeg" width="550">
-
-### Chat page
-
-<img src="https://user-images.githubusercontent.com/23011556/100032699-91edfe00-2dc6-11eb-9ceb-06f1ebc4fcd2.jpeg" width="550">
-
-
 # Chords installation manual
 * [Installation manual](https://github.com/Chords-Collab/Chords/blob/main/Installation_Manual.pdf)
 # Chords user manual
