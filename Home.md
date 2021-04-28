@@ -1,4 +1,4 @@
-# Welcome to the Chords wiki!
+[Sprint 8](https://docs.google.com/presentation/d/1-fEsWU5lm4TE3G80dTEvDYhf6f2ygUeaEFF75tWU5cg/edit?usp=sharing)# Welcome to the Chords wiki!
 
 A virtual collaboration platform for working professionals, Collage students and people working in a team but are in different locations and different time zones for effective and easy professional communication. Chords have features, such as schedule meetings, keep track of discussion, and share resources, separate channel creation for multiple participants and communicate virtually to build a better teamwork environment. 
 
@@ -56,7 +56,7 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Sprint 5](https://docs.google.com/presentation/d/1RHmCn8VD2eYUK6o_dir019aLc14q5-iq2QQ0sWsceK4/edit?usp=sharing)  
 * [Sprint 6](https://docs.google.com/presentation/d/1CPg-kA4fZahvmGB7FCcCmheORi5kjVh738uISKjeyZc/edit?usp=sharing)
 * [Sprint 7](https://docs.google.com/presentation/d/1UIKxiAZCp1bSwfQh1yf1FnszmM8dDsVVNnut4MgwC9s/edit?usp=sharing)
-*
+* [Sprint 8](https://docs.google.com/presentation/d/1-fEsWU5lm4TE3G80dTEvDYhf6f2ygUeaEFF75tWU5cg/edit?usp=sharing)
 
 # Product Backlog
 ### Semester 1: 
