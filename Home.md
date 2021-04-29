@@ -58,10 +58,10 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Retrospective sprint 4](https://github.com/Chords-Collab/Chords/files/6401236/Retrospective.sprint.4.pptx)
 
 ### CS_692:
-* [Retrospective (sprint 5)](https://docs.google.com/presentation/d/1FLlQliBAmF3nu6GTBpNUOjnjxDmuBU3Lg387xSJlQmA/edit?usp=sharing)
-* [Retrospective (Sprint 6)](https://docs.google.com/presentation/d/1iP_upzRInwfMmgJZ-CRjwxplpY7mzEdygiha3q_CvPo/edit?usp=sharing)
-* [Retrospective (sprint 7)](https://docs.google.com/presentation/d/1ekxieIreari5-Uj_ZDJ2va6YjOmNnttgA3jAb1iCoI4/edit?usp=sharing)
-* [Retrospective (sprint 8)](https://docs.google.com/presentation/d/1-fEsWU5lm4TE3G80dTEvDYhf6f2ygUeaEFF75tWU5cg/edit?usp=sharing)
+* [Retrospective sprint 5](https://github.com/Chords-Collab/Chords/files/6401251/Retrospective.sprint.5.pptx)
+* [Retrospective sprint 6](https://github.com/Chords-Collab/Chords/files/6401254/Retrospective.sprint.6.pptx)
+* [Retrospective sprint 7](https://github.com/Chords-Collab/Chords/files/6401256/Retrospective.sprint.7.pptx)
+* [Retrospective Sprint 8](https://github.com/Chords-Collab/Chords/files/6401257/Retrospective.Sprint.8.pptx)
 
 # Final Report
 * [CS691_Final Report](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs)
