@@ -33,16 +33,16 @@ A virtual collaboration platform for working professionals, Collage students and
 
 # Sprint Report
 ### CS_691: 
-* [Sprint 1](https://docs.google.com/presentation/d/14lizQRAnq0zEtbSTXmEMy1LUAPpZCzUfhP93Pq6Mg1A/edit?usp=sharing)
-* [Sprint 2](https://docs.google.com/presentation/d/1fGbJeUAGPKhgKDK4L1sk5YvznmrfMmvN0nnxKLY_MCY/edit?usp=sharing)
-* [Sprint 3](https://docs.google.com/presentation/d/1w5il5ZPtY1cYtSZZi3F-bbZcT3hkX_lNHfLaudTx4QE/edit?usp=sharing)
-* [Sprint 4](https://docs.google.com/presentation/d/1ha8UDPMeVydxowtD8QIl3zPRJox1WOiJkNUENjj-QlE/edit?usp=sharing)
+* [Sprint 1 Report](https://github.com/Chords-Collab/Chords/files/6401269/Sprint.1.Report.pptx)
+* [Sprint 2 Report](https://github.com/Chords-Collab/Chords/files/6401270/Sprint.2.report.pptx)
+* [Sprint 3 Report](https://github.com/Chords-Collab/Chords/files/6401271/Sprint.3.Report.pptx)
+* [Sprint 4 Report](https://github.com/Chords-Collab/Chords/files/6401272/Sprint.4.Report.pptx)
 
 ### CS_692:
-* [Sprint 5](https://docs.google.com/presentation/d/1RHmCn8VD2eYUK6o_dir019aLc14q5-iq2QQ0sWsceK4/edit?usp=sharing)  
-* [Sprint 6](https://docs.google.com/presentation/d/1CPg-kA4fZahvmGB7FCcCmheORi5kjVh738uISKjeyZc/edit?usp=sharing)
-* [Sprint 7](https://docs.google.com/presentation/d/1UIKxiAZCp1bSwfQh1yf1FnszmM8dDsVVNnut4MgwC9s/edit?usp=sharing)
-* [Sprint 8](https://docs.google.com/presentation/d/1-fEsWU5lm4TE3G80dTEvDYhf6f2ygUeaEFF75tWU5cg/edit?usp=sharing)
+* [Sprint 5 Report](https://github.com/Chords-Collab/Chords/files/6401273/Sprint.5.report.pptx) 
+* [Sprint 6 Report](https://github.com/Chords-Collab/Chords/files/6401275/Sprint_6.Report.pptx)
+* [Sprint 7 Report](https://github.com/Chords-Collab/Chords/files/6401274/Sprint.7.Report.pptx)
+* [Sprint 8 Report](https://github.com/Chords-Collab/Chords/files/6401276/Sprint_8.Report.pptx)
 
 # Product Backlog
 ### CS_691: 
