@@ -66,7 +66,7 @@ A virtual collaboration platform for working professionals, Collage students and
 # Final Report
 * [CS691_Final Report](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs)
 
-* [CS692_ Final Report](https://drive.google.com/file/d/16wKFv8_WCbSFisKxaeIgEz30sCDrTYfB/view?usp=sharing)
+* [CS692_ Final Report](https://drive.google.com/file/d/16-0o_0f-dgCLpGlyWbWE1uJxspvcYpW2/view?usp=sharing)
 
 
 # Tools and Technologies
