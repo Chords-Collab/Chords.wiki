@@ -75,8 +75,6 @@ A virtual collaboration platform for working professionals, Collage students and
 # Tools and Technologies
 * React JS
 * Firebase
-* MongoDB
-* NodeJs
 * Google Drive
 * Google Docs,Sheets
 * Jira 
