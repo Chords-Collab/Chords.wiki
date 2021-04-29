@@ -66,7 +66,8 @@ A virtual collaboration platform for working professionals, Collage students and
 # Final Report
 * [CS691_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401314/CS691_Final_Tech_paper.docx)
 * [CS692_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401313/CS692_Final_Tech_paper.docx)
-
+### Chords Demo
+* [Demo](https://youtu.be/Fy8vD-ER06Y)
 
 # Tools and Technologies
 * React JS
