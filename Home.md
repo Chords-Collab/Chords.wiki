@@ -52,10 +52,10 @@ A virtual collaboration platform for working professionals, Collage students and
 
 # Retrospective
 ### CS_691: 
-* [Retrospective (sprint 1)](https://docs.google.com/presentation/d/1jW6SvGI5aaaSAAzLjvKXMmyHdndEuvPQUCFgpf0spOY/edit?usp=sharing )
-* [Retrospective (sprint 2)](https://docs.google.com/presentation/d/1FRf3hOqIjCRmreS3wad6SrZ8wtV4XFPnzj4cYpT1xJs/edit?usp=sharing)
-* [Retrospective (sprint 3)](https://docs.google.com/presentation/d/1hNGWd5HHoFzDy3q-eMwjW6wG-leIJdHCSmy7G712L20/edit#slide=id.ga3025b0fe9_0_0)
-* [Retrospective (sprint 4)](https://docs.google.com/presentation/d/1OQ25dmNEjcZ0hFWPX44N8IMDR2FPuwTDAaGzPtBZgo4/edit?usp=sharing)
+* [Retrospective sprint 1](https://github.com/Chords-Collab/Chords/files/6401219/Retrospective.sprint.1.pptx)
+* [Retrospective sprint 2](https://github.com/Chords-Collab/Chords/files/6401229/Retrospective.sprint.2.pptx)
+* [Retrospective sprint 3](https://github.com/Chords-Collab/Chords/files/6401235/Retrospective.sprint.3.pptx)
+* [Retrospective sprint 4](https://github.com/Chords-Collab/Chords/files/6401236/Retrospective.sprint.4.pptx)
 
 ### CS_692:
 * [Retrospective (sprint 5)](https://docs.google.com/presentation/d/1FLlQliBAmF3nu6GTBpNUOjnjxDmuBU3Lg387xSJlQmA/edit?usp=sharing)
