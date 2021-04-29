@@ -26,15 +26,10 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Deliverable 4](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
 
 ### CS_692: 
-[Deliverable 5](https://github.com/Chords-Collab/Chords/files/6401111/CS.692.Sprint.5.pptx)
-[Deliverable 6](https://github.com/Chords-Collab/Chords/files/6401112/CS.692.Sprint.6.pptx)
-[Deliverable 7](https://github.com/Chords-Collab/Chords/files/6401113/CS.692.Sprint.7.pptx)
-[Deliverable 8](https://github.com/Chords-Collab/Chords/files/6401121/CS.692.Sprint.8.pptx)
-
-* [Deliverable 5]()
-* [Deliverable 6](https://docs.google.com/presentation/d/12hQEpTPswN-bQs5ZXnEMjHd1aPGXBWowwwZww8XnHuY/edit?usp=sharing)
-* [Deliverable 7](https://docs.google.com/presentation/d/1Ys3q2o-VBUoZFxZXv9A_qRKfHkznJy03MqTOmPvOydM/edit#slide=id.gbe9a043d2c_0_3841 )
-* [Deliverable 8](https://docs.google.com/presentation/d/1sBGnL79CS0hlgRZngVUFz-LmpOIdCw9dYYXZwmvDt-w/edit#slide=id.gc8632e13ee_0_8)
+*[Deliverable 5](https://github.com/Chords-Collab/Chords/files/6401111/CS.692.Sprint.5.pptx)
+*[Deliverable 6](https://github.com/Chords-Collab/Chords/files/6401112/CS.692.Sprint.6.pptx)
+*[Deliverable 7](https://github.com/Chords-Collab/Chords/files/6401113/CS.692.Sprint.7.pptx)
+*[Deliverable 8](https://github.com/Chords-Collab/Chords/files/6401121/CS.692.Sprint.8.pptx)
 
 # Sprint Report
 ### CS_691: 
