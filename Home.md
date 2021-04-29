@@ -26,6 +26,10 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Deliverable 4](https://docs.google.com/presentation/d/1JbzvsiHFEEms5_1RXue3rA33DkRlg3_9IuelN0jLwOk/edit?usp=sharing)
 
 ### CS_692: 
+* [CS 692 Sprint 5.pptx](https://github.com/Chords-Collab/Chords/files/6401111/CS.692.Sprint.5.pptx)
+* [CS 692 Sprint 6.pptx](https://github.com/Chords-Collab/Chords/files/6401112/CS.692.Sprint.6.pptx)
+* [CS 692 Sprint 7.pptx](https://github.com/Chords-Collab/Chords/files/6401113/CS.692.Sprint.7.pptx)
+* [CS 692 Sprint 8.pptx](https://github.com/Chords-Collab/Chords/files/6401121/CS.692.Sprint.8.pptx)
 * [Deliverable 5](https://docs.google.com/presentation/d/1FeXZ6bsEIsEZaiUMOODmkrWzT2lz79jibpJhqq67wF0/edit#slide=id.gbe9a043d2c_0_15403)
 * [Deliverable 6](https://docs.google.com/presentation/d/12hQEpTPswN-bQs5ZXnEMjHd1aPGXBWowwwZww8XnHuY/edit?usp=sharing)
 * [Deliverable 7](https://docs.google.com/presentation/d/1Ys3q2o-VBUoZFxZXv9A_qRKfHkznJy03MqTOmPvOydM/edit#slide=id.gbe9a043d2c_0_3841 )
