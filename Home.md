@@ -64,9 +64,8 @@ A virtual collaboration platform for working professionals, Collage students and
 * [Retrospective Sprint 8](https://github.com/Chords-Collab/Chords/files/6401257/Retrospective.Sprint.8.pptx)
 
 # Final Report
-* [CS691_Final Report](https://docs.google.com/document/d/1TCvscsuGKa0AVwLggf4j6VuxwSPYTa_S/edit#heading=h.gjdgxs)
-
-* [CS692_ Final Report](https://drive.google.com/file/d/16-0o_0f-dgCLpGlyWbWE1uJxspvcYpW2/view?usp=sharing)
+* [CS691_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401314/CS691_Final_Tech_paper.docx)
+* [CS692_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401313/CS692_Final_Tech_paper.docx)
 
 # Chords Demo
 * [Demo](https://drive.google.com/file/d/1vMK-5ABIKw-gMNyV9zJWxQDLjaacvKp-/view?usp=sharing)
