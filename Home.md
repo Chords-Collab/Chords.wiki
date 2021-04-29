@@ -13,7 +13,7 @@ A virtual collaboration platform for working professionals, Collage students and
 <img src="https://user-images.githubusercontent.com/23011556/111379459-8bd3a400-8679-11eb-80f8-948e1e74067a.jpeg" width="870" height="700">
 
 # Chords installation manual
-* [Installation manual](https://github.com/Chords-Collab/Chords/blob/main/Installation_Manual.pdf)
+* [Installation manual](https://drive.google.com/file/d/1rTYZUapwxdKFAQXhkHPrPnpRgY2Mo8AL/view?usp=sharing)
 # Chords user manual
 * [User manual](https://drive.google.com/file/d/1xzGeyyAcUD6-5ZFI3o1PH_tDfzp-xrqI/view?usp=sharing)
 
