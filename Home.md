@@ -15,7 +15,7 @@ A virtual collaboration platform for working professionals, Collage students and
 # Chords installation manual
 * [Installation manual](https://github.com/Chords-Collab/Chords/blob/main/Installation_Manual.pdf)
 # Chords user manual
-* [User manual](https://github.com/Chords-Collab/Chords/blob/main/User_Manual.pdf)
+* [User manual](https://drive.google.com/file/d/1xzGeyyAcUD6-5ZFI3o1PH_tDfzp-xrqI/view?usp=sharing)
 
 # Deliverables
 ### semester 1: 
