@@ -46,10 +46,9 @@ A virtual collaboration platform for working professionals, Collage students and
 
 # Product Backlog
 ### CS_691: 
-* [CS691 Product Backlog](https://docs.google.com/presentation/d/1V8SBJy5qouaZV45ZggOwI_bYqsxQvq0Ygj3tjHp6kwI/edit?usp=sharing)
-
+* [CS691 Product Backlog](https://github.com/Chords-Collab/Chords/files/6401213/CS691.Product.Backlog.pptx)
 ### CS_692:
-* [CS692 Product Backlog](https://docs.google.com/presentation/d/1pkcbePrZRMU69UaR6XYcL4X9a5DkrMctiix1cVmnW-w/edit?usp=sharing)
+* [CS692 Product Backlog](https://github.com/Chords-Collab/Chords/files/6401215/CS692.Product.backlog.pptx)
 
 # Retrospective
 ### CS_691: 
