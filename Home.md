@@ -69,6 +69,8 @@ A virtual collaboration platform for working professionals, Collage students and
 
 * [CS692_ Final Report](https://drive.google.com/file/d/16-0o_0f-dgCLpGlyWbWE1uJxspvcYpW2/view?usp=sharing)
 
+# Chords Demo
+* [Demo](https://drive.google.com/file/d/1vMK-5ABIKw-gMNyV9zJWxQDLjaacvKp-/view?usp=sharing)
 
 # Tools and Technologies
 * React JS
