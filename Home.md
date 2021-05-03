@@ -1,7 +1,7 @@
-# CHORDS - Pace University Capstone Project 2020-2021
+# CHORDS - Pace University Capstone Project (2020-2021)
 # Welcome to CHORDS wiki!
 ## About Our Project, CHORDS:
-Chords is a  virtual collaboration platform for working professionals, Collage students and people working in a team but are in different locations and different time zones for effective and easy professional communication during this pandemic. Chords have features, such as schedule meetings, keep track of discussion, and share resources, separate channel creation for multiple participants and communicate virtually to build a better teamwork environment. 
+A virtual working collaboration tool, "CHORDS" can solve the inconvenience of working/communicating virtually during this pandemic. During this pandemic period the popularity of virtual collaboration tools are increasing due to their flexibility and multi-functionality. However using multiple virtual communication tools can lower the work efficiency such as waiting on a response and switching between other tools. Our tool, Chords, is aimed to provide a single platform to help people to collaborate, communicate and Share resource efficiently. Chords is for working professionals, Collage students and people working in a team but are in different locations and different time zones for effective and easy professional communication. Chords have features, such as schedule meetings, keep track of discussion, and share resources, separate channel creation for multiple participants and communicate virtually to build a better teamwork environment. 
 
 # Team Members
 1. Beibei Zhang 
@@ -77,20 +77,20 @@ Chords is a  virtual collaboration platform for working professionals, Collage s
 * [CS691_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401314/CS691_Final_Tech_paper.docx)
 * [CS692_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401313/CS692_Final_Tech_paper.docx)
 
-# Chords Demo
-* [Demo](https://youtu.be/Fy8vD-ER06Y)
-
-# Chords Source Code
-* To see the source code for Chords please click [here](https://github.com/Chords-Collab/Chords)
-
 ## Tools and Technologies Used
 * React JS
 * Firebase
 * Google Drive
 * Google Docs,Sheets
 * Jira 
+
+# Chords Demo
+* [Demo](https://youtu.be/Fy8vD-ER06Y)
+
+# Chords Source Code
+* To see the source code for Chords please click [here](https://github.com/Chords-Collab/Chords)
  
-## Team Communication
-* Zoom Meeting
-* WhatsApp Group
+# Team Communication
+* Zoom 
+* WhatsApp
 
