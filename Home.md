@@ -68,9 +68,12 @@ A virtual collaboration platform for working professionals, Collage students and
 * [CS692_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401313/CS692_Final_Tech_paper.docx)
 
 # Chords Presentations
+### CS_691: 
 * [Sprint 1](https://youtu.be/9Uks15vYJcU) 
 * [Sprint 2]() 
 * [Sprint 3(It is Tech Paper )](https://github.com/Chords-Collab/Chords/files/6401108/Deliverable3.docx) 
+* [Sprint 4](https://youtu.be/C53Vfu1990w)
+### CS_692: 
 * [Sprint 5](https://youtu.be/9Uks15vYJcU)
 * [Sprint 6](https://youtu.be/IOMSo6fgj6Q)
 * [Sprint 7](https://youtu.be/inCQRCyXQ7U)
