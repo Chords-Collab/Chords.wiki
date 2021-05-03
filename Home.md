@@ -71,7 +71,7 @@ A virtual collaboration platform for working professionals, Collage students and
 ### CS_691: 
 * [Sprint 1](https://youtu.be/9Uks15vYJcU) 
 * [Sprint 2]() 
-* [Sprint 3( Tech Paper Submission (No Presentation) )](https://github.com/Chords-Collab/Chords/files/6401108/Deliverable3.docx) 
+* [Sprint 3( Tech Paper)](https://github.com/Chords-Collab/Chords/files/6401108/Deliverable3.docx) 
 * [Sprint 4](https://youtu.be/C53Vfu1990w)
 ### CS_692: 
 * [Sprint 5](https://youtu.be/9Uks15vYJcU)
