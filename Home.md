@@ -70,7 +70,7 @@ A virtual collaboration platform for working professionals, Collage students and
 # Chords Presentations
 ### CS_691: 
 * [Sprint 1](https://youtu.be/9Uks15vYJcU)
-* [Sprint 2]() 
+* [Sprint 2](https://youtu.be/fe9-egXIrsg) 
 * [Sprint 4](https://youtu.be/C53Vfu1990w)
 ### CS_692: 
 * [Sprint 5](https://youtu.be/9Uks15vYJcU)
