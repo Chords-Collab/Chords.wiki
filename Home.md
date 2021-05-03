@@ -69,6 +69,10 @@ A virtual collaboration platform for working professionals, Collage students and
 
 # Chords Presentations 
 * [Sprint 5](https://youtu.be/9Uks15vYJcU)
+* [Sprint 6](https://youtu.be/IOMSo6fgj6Q)
+* [Sprint 7](https://youtu.be/inCQRCyXQ7U)
+* [Sprint 8](https://youtu.be/NZGXMNSLd5w)
+
 # Chords Demo
 * [Demo](https://youtu.be/Fy8vD-ER06Y)
 
