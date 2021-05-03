@@ -1,5 +1,5 @@
 # CHORDS - Pace University Capstone Project 2020-2021
-# Welcome to the Chords wiki!
+# Welcome to CHORDS wiki!
 ## About Our Project, CHORDS:
 Chords is a  virtual collaboration platform for working professionals, Collage students and people working in a team but are in different locations and different time zones for effective and easy professional communication during this pandemic. Chords have features, such as schedule meetings, keep track of discussion, and share resources, separate channel creation for multiple participants and communicate virtually to build a better teamwork environment. 
 
@@ -13,62 +13,26 @@ Chords is a  virtual collaboration platform for working professionals, Collage s
 
 <img src="https://user-images.githubusercontent.com/23011556/116603050-76010200-a8fa-11eb-9a0d-59f004441089.PNG" width="900" height="700">
 
-
-# Chords installation manual
+# Chords Installation Manual
 * [Installation manual](https://github.com/Chords-Collab/Chords/files/6401045/Installation_Manual.pdf)
-# Chords user manual
+# Chords User Manual
 * [User manual](https://github.com/Chords-Collab/Chords/files/6401052/User_Manual.pdf)
 
-# Deliverables
+# Chords Deliverables(CS_691 and CS_692)
+
+## Chords  Presentations PPTs
 ### CS_691: 
 * [Deliverable 1](https://github.com/Chords-Collab/Chords/files/6401105/CS691.Presentation.1.pptx)
 * [Deliverable 2](https://github.com/Chords-Collab/Chords/files/6401107/CS691.Presentation.2.pptx)
 * [Deliverable 3](https://github.com/Chords-Collab/Chords/files/6401108/Deliverable3.docx)
 * [Deliverable 4](https://github.com/Chords-Collab/Chords/files/6401109/CS691.Presentation.4.pptx)
-
 ### CS_692: 
 * [Deliverable 5](https://github.com/Chords-Collab/Chords/files/6401111/CS.692.Sprint.5.pptx)
 * [Deliverable 6](https://github.com/Chords-Collab/Chords/files/6401112/CS.692.Sprint.6.pptx)
 * [Deliverable 7](https://github.com/Chords-Collab/Chords/files/6401113/CS.692.Sprint.7.pptx)
 * [Deliverable 8](https://github.com/Chords-Collab/Chords/files/6401121/CS.692.Sprint.8.pptx)
 
-# Sprint Report
-### CS_691: 
-* [Sprint 1 Report](https://github.com/Chords-Collab/Chords/files/6401269/Sprint.1.Report.pptx)
-* [Sprint 2 Report](https://github.com/Chords-Collab/Chords/files/6401270/Sprint.2.report.pptx)
-* [Sprint 3 Report](https://github.com/Chords-Collab/Chords/files/6401271/Sprint.3.Report.pptx)
-* [Sprint 4 Report](https://github.com/Chords-Collab/Chords/files/6401272/Sprint.4.Report.pptx)
-
-### CS_692:
-* [Sprint 5 Report](https://github.com/Chords-Collab/Chords/files/6401273/Sprint.5.report.pptx) 
-* [Sprint 6 Report](https://github.com/Chords-Collab/Chords/files/6401275/Sprint_6.Report.pptx)
-* [Sprint 7 Report](https://github.com/Chords-Collab/Chords/files/6401274/Sprint.7.Report.pptx)
-* [Sprint 8 Report](https://github.com/Chords-Collab/Chords/files/6401276/Sprint_8.Report.pptx)
-
-# Product Backlog
-### CS_691: 
-* [CS691 Product Backlog](https://github.com/Chords-Collab/Chords/files/6401213/CS691.Product.Backlog.pptx)
-### CS_692:
-* [CS692 Product Backlog](https://github.com/Chords-Collab/Chords/files/6401215/CS692.Product.backlog.pptx)
-
-# Retrospective
-### CS_691: 
-* [Retrospective sprint 1](https://github.com/Chords-Collab/Chords/files/6401219/Retrospective.sprint.1.pptx)
-* [Retrospective sprint 2](https://github.com/Chords-Collab/Chords/files/6401229/Retrospective.sprint.2.pptx)
-* [Retrospective sprint 3](https://github.com/Chords-Collab/Chords/files/6401235/Retrospective.sprint.3.pptx)
-* [Retrospective sprint 4](https://github.com/Chords-Collab/Chords/files/6401236/Retrospective.sprint.4.pptx)
-
-### CS_692:
-* [Retrospective sprint 5](https://github.com/Chords-Collab/Chords/files/6401251/Retrospective.sprint.5.pptx)
-* [Retrospective sprint 6](https://github.com/Chords-Collab/Chords/files/6401254/Retrospective.sprint.6.pptx)
-* [Retrospective sprint 7](https://github.com/Chords-Collab/Chords/files/6401256/Retrospective.sprint.7.pptx)
-* [Retrospective Sprint 8](https://github.com/Chords-Collab/Chords/files/6401257/Retrospective.Sprint.8.pptx)
-
-# Final Report
-* [CS691_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401314/CS691_Final_Tech_paper.docx)
-* [CS692_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401313/CS692_Final_Tech_paper.docx)
-
-# Chords Presentations
+## Chords Presentation Videos
 ### CS_691: 
 * [Sprint 1](https://youtu.be/9Uks15vYJcU)
 * [Sprint 2](https://youtu.be/fe9-egXIrsg) 
@@ -79,17 +43,54 @@ Chords is a  virtual collaboration platform for working professionals, Collage s
 * [Sprint 7](https://youtu.be/inCQRCyXQ7U)
 * [Sprint 8](https://youtu.be/NZGXMNSLd5w)
 
+## Chords Sprint Reports
+### CS_691: 
+* [Sprint 1 Report](https://github.com/Chords-Collab/Chords/files/6401269/Sprint.1.Report.pptx)
+* [Sprint 2 Report](https://github.com/Chords-Collab/Chords/files/6401270/Sprint.2.report.pptx)
+* [Sprint 3 Report](https://github.com/Chords-Collab/Chords/files/6401271/Sprint.3.Report.pptx)
+* [Sprint 4 Report](https://github.com/Chords-Collab/Chords/files/6401272/Sprint.4.Report.pptx)
+### CS_692:
+* [Sprint 5 Report](https://github.com/Chords-Collab/Chords/files/6401273/Sprint.5.report.pptx) 
+* [Sprint 6 Report](https://github.com/Chords-Collab/Chords/files/6401275/Sprint_6.Report.pptx)
+* [Sprint 7 Report](https://github.com/Chords-Collab/Chords/files/6401274/Sprint.7.Report.pptx)
+* [Sprint 8 Report](https://github.com/Chords-Collab/Chords/files/6401276/Sprint_8.Report.pptx)
+
+## Chords Product Backlog
+### CS_691: 
+* [CS691 Product Backlog](https://github.com/Chords-Collab/Chords/files/6401213/CS691.Product.Backlog.pptx)
+### CS_692:
+* [CS692 Product Backlog](https://github.com/Chords-Collab/Chords/files/6401215/CS692.Product.backlog.pptx)
+
+## Chords Sprint Retrospectives
+### CS_691: 
+* [Retrospective sprint 1](https://github.com/Chords-Collab/Chords/files/6401219/Retrospective.sprint.1.pptx)
+* [Retrospective sprint 2](https://github.com/Chords-Collab/Chords/files/6401229/Retrospective.sprint.2.pptx)
+* [Retrospective sprint 3](https://github.com/Chords-Collab/Chords/files/6401235/Retrospective.sprint.3.pptx)
+* [Retrospective sprint 4](https://github.com/Chords-Collab/Chords/files/6401236/Retrospective.sprint.4.pptx)
+### CS_692:
+* [Retrospective sprint 5](https://github.com/Chords-Collab/Chords/files/6401251/Retrospective.sprint.5.pptx)
+* [Retrospective sprint 6](https://github.com/Chords-Collab/Chords/files/6401254/Retrospective.sprint.6.pptx)
+* [Retrospective sprint 7](https://github.com/Chords-Collab/Chords/files/6401256/Retrospective.sprint.7.pptx)
+* [Retrospective Sprint 8](https://github.com/Chords-Collab/Chords/files/6401257/Retrospective.Sprint.8.pptx)
+
+## Chord Final Reports
+* [CS691_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401314/CS691_Final_Tech_paper.docx)
+* [CS692_Final_Tech_paper](https://github.com/Chords-Collab/Chords/files/6401313/CS692_Final_Tech_paper.docx)
+
 # Chords Demo
 * [Demo](https://youtu.be/Fy8vD-ER06Y)
 
-# Tools and Technologies
+# Chords Source Code
+* To see the source code for Chords please click [here](https://github.com/Chords-Collab/Chords)
+
+## Tools and Technologies Used
 * React JS
 * Firebase
 * Google Drive
 * Google Docs,Sheets
 * Jira 
  
-# Communication
+## Team Communication
 * Zoom Meeting
 * WhatsApp Group
 
