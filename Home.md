@@ -11,7 +11,7 @@ A virtual working collaboration tool, "CHORDS" can solve the inconvenience of wo
 5. Vinay More
 6. Viswanathan Ramani
 
-<img src="https://user-images.githubusercontent.com/23011556/116603050-76010200-a8fa-11eb-9a0d-59f004441089.PNG" width="900" height="700">
+<img src="https://user-images.githubusercontent.com/23011556/116945418-922bd880-ac45-11eb-830c-9cb49ee2b9bb.jpeg" width="700" height="700">
 
 # Chords Installation Manual
 * [Installation manual](https://github.com/Chords-Collab/Chords/files/6401045/Installation_Manual.pdf)
