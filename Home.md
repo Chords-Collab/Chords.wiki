@@ -1,4 +1,5 @@
-# CHORDS - Pace University Capstone Project (2020-2021)
+# Team 6  - Pace University Capstone Project (2020-2021)
+# CHORDS - The Virtual Collaboration Tool
 # Welcome to CHORDS wiki!
 ## About Our Project, CHORDS:
 A virtual working collaboration tool, "CHORDS" can solve the inconvenience of working/communicating virtually during this pandemic. During this pandemic period the popularity of virtual collaboration tools are increasing due to their flexibility and multi-functionality. However using multiple virtual communication tools can lower the work efficiency such as waiting on a response and switching between other tools. Our tool, Chords, is aimed to provide a single platform to help people to collaborate, communicate and Share resource efficiently. Chords is for working professionals, Collage students and people working in a team but are in different locations and different time zones for effective and easy professional communication. Chords have features, such as schedule meetings, keep track of discussion, and share resources, separate channel creation for multiple participants and communicate virtually to build a better teamwork environment. 
