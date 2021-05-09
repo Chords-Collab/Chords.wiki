@@ -1,4 +1,4 @@
-# Team 6  - Pace University Capstone Project (2020-2021)
+# Team 6 ZeroBug  - Pace University Capstone Project (2020-2021)
 # CHORDS - The Virtual Collaboration Tool
 # Welcome to CHORDS wiki!
 ## About Our Project, CHORDS:
